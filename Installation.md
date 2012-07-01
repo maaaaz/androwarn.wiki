@@ -47,7 +47,7 @@ Options:
                         Verbosity level { 1-3 }  ( ESSENTIAL, MODERATE,
                         ADVANCED, EXPERT )
   -r REPORT, --report=REPORT
-                        Report type { txt, html, pdf }
+                        Report type { txt, html }
   -L LOG_LEVEL, --log-level=LOG_LEVEL
                         Log level { DEBUG, INFO, WARN, ERROR, CRITICAL }
   -n NO_CONNECTION, --no-connection=NO_CONNECTION
