@@ -14,7 +14,7 @@ Guided install on Ubuntu/Debian
 $ sudo apt-get install python python-setuptools python-jinja2 git mercurial
 ```
 
-2. Download the latest Chilkat module on https://www.chilkatsoft.com/python.asp, according to your architecture (32 or 64 bits) and your python version (2.5, 2.6, 2.7, 3.1, 3.2)
+2. Download the latest Chilkat module on https://www.chilkatsoft.com/python.asp, according to your architecture (32 or 64 bits) and your python version (2.5, 2.6, 2.7, 3.0, 3.1, 3.2)
 ```
 $ wget https://www.chilkatsoft.com/download/chilkat-9.3.1-python-2.6-i686-linux.tar.gz
 $ tar xvf chilkat-9.3.1-python-2.6-i686-linux.tar.gz
