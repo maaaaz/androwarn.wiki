@@ -30,5 +30,5 @@ $ sudo python setup.py install
 ```
 4. Download Androwarn's sources:
 ```
-git clone https://github.com/maaaaz/androwarn.git
+$ git clone https://github.com/maaaaz/androwarn.git
 ```
