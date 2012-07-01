@@ -1,1 +1,4 @@
-Welcome to the androwarn wiki!
+Androwarn Wiki
+--------------
+
+* Getting started
