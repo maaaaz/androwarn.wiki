@@ -9,7 +9,7 @@ $ git clone https://github.com/maaaaz/androwarn.git
 
 Guided install on Ubuntu/Debian
 ----------------------
-1. Install python, jinja2 and get development packages on your host:
+1. Install python, jinja2, git and mercurial development packages on your host:
 ```
 $ sudo apt-get install python python-setuptools python-jinja2 git mercurial
 ```
