@@ -31,3 +31,30 @@ $ sudo python setup.py install
 ```
 $ git clone https://github.com/maaaaz/androwarn.git
 ```
+
+Run Androwarn
+-------------
+After a successful installation of all the dependencies
+```
+$ python androwarn.py -h
+Usage: androwarn.py [options]
+
+Options:
+  -h, --help            show this help message and exit
+  -i INPUT, --input=INPUT
+                        APK file to analyze
+  -v VERBOSE, --verbose=VERBOSE
+                        Verbosity level { 1-3 }  ( ESSENTIAL, MODERATE,
+                        ADVANCED, EXPERT )
+  -r REPORT, --report=REPORT
+                        Report type { txt, html, pdf }
+  -L LOG_LEVEL, --log-level=LOG_LEVEL
+                        Log level { DEBUG, INFO, WARN, ERROR, CRITICAL }
+  -n NO_CONNECTION, --no-connection=NO_CONNECTION
+                        Disable lookups on Google Play
+
+```
+
+```
+$ python androwarn.py -h
+```
