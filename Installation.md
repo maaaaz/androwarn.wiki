@@ -56,5 +56,7 @@ Options:
 ```
 
 ```
-$ python androwarn.py -h
+$ python androwarn.py -i SampleApplication/bin/SampleApplication.apk -v 3 -r html -n
+[+] Analysis successfully completed and HTML file report available './Report/com.androwarn.sampleapplication.html'
 ```
+Go in the `Report` directory and open the file report `com.androwarn.sampleapplication.html` in your prefered web browser
