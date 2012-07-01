@@ -4,23 +4,25 @@ Getting Androwarn
 -----------------
 Clone the github repository: 
 ```
-git clone https://github.com/maaaaz/androwarn.git
+$ git clone https://github.com/maaaaz/androwarn.git
 ```
 
 Guided install on Ubuntu/Debian
 ----------------------
 1. Install python, jinja2 and get development packages on your host:
 ```
-sudo apt-get install python python-setuptools python-jinja2 git
+$ sudo apt-get install python python-setuptools python-jinja2 git
 ```
+
 2. Download the latest Chilkat module on https://www.chilkatsoft.com/python.asp
 For a 32 bits architecture, python2.6 environment, 
 ```
-wget https://www.chilkatsoft.com/download/chilkat-9.3.1-python-2.6-i686-linux.tar.gz
-tar xvf chilkat-9.3.1-python-2.6-i686-linux.tar.gz
-mv usr/local/lib/python2.6/site-packages/* /usr/local/lib/python2.6/dist-packages
+$ wget https://www.chilkatsoft.com/download/chilkat-9.3.1-python-2.6-i686-linux.tar.gz
+$ tar xvf chilkat-9.3.1-python-2.6-i686-linux.tar.gz
+$ mv usr/local/lib/python2.6/site-packages/* /usr/local/lib/python2.6/dist-packages
 ```
-**Putting the chilkat files in the "/usr/local/lib/python2.6/site-packages" hasn't worked on my debian squeeze, that's why I'm putting them is the "/usr/local/lib/python2.6/dist-packages" directory.**
+**For some obscure reasons, putting the chilkat files in the "/usr/local/lib/python2.6/site-packages" hasn't worked on my debian squeeze, that's why I'm putting them is the "/usr/local/lib/python2.6/dist-packages" directory.**
+
 3. Download Androwarn's sources:
 ```
 git clone https://github.com/maaaaz/androwarn.git
