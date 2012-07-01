@@ -1,4 +1,4 @@
 Androwarn Wiki
 --------------
 
-* Getting started
+* [Getting started](https://github.com/maaaaz/androwarn/wiki/Installation)
