@@ -52,11 +52,11 @@ Options:
                         Log level { DEBUG, INFO, WARN, ERROR, CRITICAL }
   -n NO_CONNECTION, --no-connection=NO_CONNECTION
                         Disable lookups on Google Play
-
 ```
 
 ```
 $ python androwarn.py -i SampleApplication/bin/SampleApplication.apk -v 3 -r html -n
 [+] Analysis successfully completed and HTML file report available './Report/com.androwarn.sampleapplication.html'
 ```
-Go in the `Report` directory and open the file report `com.androwarn.sampleapplication.html` in your prefered web browser
+Go in the `Report` directory and open the file report `com.androwarn.sampleapplication.html` in your prefered web browser :)
+That's all folks !
