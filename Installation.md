@@ -32,7 +32,7 @@ $ sudo python setup.py install
 $ git clone https://github.com/maaaaz/androwarn.git
 ```
 
-Run Androwarn
+Running Androwarn
 -------------
 After a successful installation of all the dependencies
 ```
