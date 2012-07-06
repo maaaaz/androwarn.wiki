@@ -34,7 +34,7 @@ $ git clone https://github.com/maaaaz/androwarn.git
 
 Running Androwarn
 -------------
-After a successful installation of all the dependencies
+After a successful installation of all the dependencies:
 ```
 $ python androwarn.py -h
 Usage: androwarn.py [options]
