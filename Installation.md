@@ -11,7 +11,7 @@ Guided install on Ubuntu/Debian
 ----------------------
 1. Install python, jinja2, git and mercurial development packages on your host:
 ```
-$ sudo apt-get install python python-setuptools python-jinja2 git
+$ sudo apt-get install python python-jinja2 git
 ```
 
 2. Download the latest Chilkat module on https://www.chilkatsoft.com/python.asp, according to your architecture (32 or 64 bits) and your python version (2.5, 2.6, 2.7, 3.0, 3.1, 3.2)
