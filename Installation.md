@@ -22,7 +22,7 @@ $ mv usr/local/lib/python2.6/site-packages/* /usr/local/lib/python2.6/dist-packa
 ```
 _For some obscure reasons, putting the chilkat files in the `/usr/local/lib/python2.6/site-packages` directory does not work on Debian squeeze, that's why I'm putting them in the `/usr/local/lib/python2.6/dist-packages` directory_
 
-3. Download Androwarn's sources:
+3. Download Androwarn source code:
 ```
 $ git clone https://github.com/maaaaz/androwarn.git
 ```
