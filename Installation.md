@@ -45,7 +45,7 @@ Options:
   -d, --display-report  Display analysis results to stdout
   -L LOG_LEVEL, --log-level=LOG_LEVEL
                         Log level { DEBUG, INFO, WARN, ERROR, CRITICAL }
-  -n, --no-connection   Disable lookups on Google Playy
+  -n, --no-connection   Disable lookups on Google Play
 ```
 
 ```
