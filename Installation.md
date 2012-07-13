@@ -39,9 +39,12 @@ Options:
   -i INPUT, --input=INPUT
                         APK file to analyze
   -v VERBOSE, --verbose=VERBOSE
-                        Verbosity level { 1-3 }  ( ESSENTIAL, ADVANCED, EXPERT )
+                        Verbosity level { 1-3 }  ( ESSENTIAL, ADVANCED, EXPERT
+                        )
   -r REPORT, --report=REPORT
                         Report type { txt, html }
+  -d DISPLAY_REPORT, --display-report=DISPLAY_REPORT
+                        Display analysis results to stdout
   -L LOG_LEVEL, --log-level=LOG_LEVEL
                         Log level { DEBUG, INFO, WARN, ERROR, CRITICAL }
   -n NO_CONNECTION, --no-connection=NO_CONNECTION
