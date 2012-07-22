@@ -198,7 +198,7 @@ def gather_telephony_services_abuse(x) :
     return result
 ```
 
-## 5. Weight your criteria results according to user level ##
+## 5. Weight your criteria according to a user level of verbosity ##
 After creating and developing your own criteria, you should give it a weight, in order to respect the user choice of verbosity.  
 The current predefined levels are :
 ```
