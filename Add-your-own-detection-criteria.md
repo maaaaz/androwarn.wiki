@@ -23,7 +23,7 @@ Depending on the answer, the procedure a bit differs.
 
 During this tutorial, I will take the example of adding a new category named "Telephony services abuse". If you have read the reminder above, you know that this category is already present in the current Androwarn version.  
   
-If you don't need to create a new category, please ignore the steps #1, #2 and #3.  
+If your new criteria can be included in an existing category, you don't need to create a new category, so please ignore the steps #1, #2 and #3.  
 
 ## 1. Create a new category ##
 The data hierarchy for synthesis can be found in `androwarn/androwarn/analysis/analysis.py` in the `perform_analysis()` function.
@@ -129,7 +129,7 @@ from androwarn.search.malicious_behaviours.telephony_services import *
 ```
 
 ## 4. Code your detection criteria ##
-You need to code your analysis functions and the gather one inside the category's python file located in the `androwarn/search/malicious_behaviours` directory : 
+You need to code your analysis functions and the gather one inside the category's python file located in the `androwarn/search/malicious_behaviours` directory (`telephony_services.py` for this example): 
 * `detect_Telephony_SMS_abuse(x)` : your first criteria
 ```python
 def detect_Telephony_SMS_abuse(x) :
