@@ -22,7 +22,8 @@ Firstly, you should wonder __"Does my new detection criteria concern an existing
 Depending on the answer, the procedure a bit differs.
 
 During this tutorial, I will take the example of adding a new category named "Telephony services abuse". If you have read the reminder above, you know that this category is already present in the current Androwarn version.  
-If you don't need to create a new category, ignore the steps #1, #2 and #3.  
+  
+If you don't need to create a new category, please ignore the steps #1, #2 and #3.  
 
 ## 1. Create a new category ##
 The data hierarchy for synthesis can be found in `androwarn/androwarn/analysis/analysis.py` in the `perform_analysis()` function.
