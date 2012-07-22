@@ -11,4 +11,4 @@ Know more about Androwarn
 
 How-To's
 -------------------------
-* Quickly add your extension
+* Quickly integrate your own extension
