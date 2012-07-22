@@ -7,7 +7,7 @@ Getting started
 Know more about Androwarn
 -------------------------
 * [Project poster](https://github.com/maaaaz/androwarn/wiki/Poster)
-* Overview of the project structure
+* [Overview of the project structure](https://github.com/maaaaz/androwarn/wiki/Project-structure-overview)
 
 How-To's
 -------------------------
