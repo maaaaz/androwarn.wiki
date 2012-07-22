@@ -199,7 +199,7 @@ def gather_telephony_services_abuse(x) :
 ```
 
 ## 5. Weight your criteria according to a user level of verbosity ##
-After creating and developing your own criteria, you should give it a weight, in order to respect the user choice of verbosity.  
+After creating and developing your own criteria you should give it a weight, in order to respect the user choice of verbosity.  
 The current predefined levels are :
 ```
 Essential (-v 1) for newbies
@@ -267,7 +267,7 @@ data_level  = {
                      'external_packages_list'               : 3 
     }
 ```
-Simply add this dictionary entry `'telephony_services_abuse': 1` in the `# Malicious Behaviours Detection` zone.
+Simply add this dictionary entry `'telephony_services_abuse': 1` in the `# Malicious Behaviours Detection` zone if you want to print out your criteria's results for a verbosity >= 1.
 
 That's all !
 If you have not missed anything, your new criteria should now be included in the solution and yield some results in the report.
