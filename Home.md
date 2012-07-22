@@ -11,4 +11,4 @@ Know more about Androwarn
 
 How-To's
 -------------------------
-* Quickly integrate your own detection criteria
+* [Quickly integrate your own detection criteria](https://github.com/maaaaz/androwarn/wiki/Add-your-own-detection-criteria)
