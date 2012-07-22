@@ -19,7 +19,7 @@ Before going any further, a brief reminder about the current malicious behaviors
 * Denial of Service: event notification deactivation, file deletion, process killing, virtual keyboard disable, terminal shutdown/reboot...
 ```
 Firstly, you should wonder __"Does my new detection criteria concern an existing category or do I need to create a new category ?"__.  
-Depending on the answer, the procedure a bit differs.
+Depending on the answer, the procedure differs a bit.
 
 During this tutorial, I will take the example of adding a new category named "Telephony services abuse". If you have read the reminder above, you know that this category is already present in the current Androwarn version.  
   
