@@ -122,8 +122,8 @@ So basically to add your criteria, simply add a tuple `( 'telephony_services_abu
 Go into `androwarn/search/malicious_behaviours` and create a new python file, for instance named `telephony_services.py`.
 Feel free to copy another's detection criteria file header for imports and logguer declaration.
 
-## 3 Reference your new category python file in the global imports ##
-Open the file `androwarn/search/search.py` and add this line:
+## 3 Reference your new category in the global imports ##
+Open the file `androwarn/search/search.py` and add this line to import your new `telephony_services.py` file:
 ```python
 from androwarn.search.malicious_behaviours.telephony_services import *
 ```
