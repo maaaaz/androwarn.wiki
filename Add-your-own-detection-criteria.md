@@ -198,5 +198,76 @@ def gather_telephony_services_abuse(x) :
     return result
 ```
 
+## 5. Weight your criteria results according to user level ##
+After creating and developing your own criteria, you should give it a weight, in order to respect the user choice of verbosity. 
+The predefined levels are :
+```
+Essential (-v 1) for newbies
+Advanced (-v 2)
+Expert (-v 3)
+```
+In order to do it, open the `androwarn/report/report.py` file and take a look at the data_level structure :
+```python
+data_level  = {
+                    # Application
+                     'application_name'                     : 1 ,
+                     'application_version'                  : 1 ,
+                     'package_name'                         : 1 ,
+                     'description'                          : 1 ,
+                    
+                    
+                    # Malicious Behaviours Detection
+                    # -- Telephony identifiers leakage              
+                     'telephony_identifiers_leakage'        : 1 ,
+                    
+                    # -- Device settings harvesting             
+                     'device_settings_harvesting'           : 1 ,
+                    
+                    # -- Physical location lookup
+                     'location_lookup'                      : 1 ,
+
+                    # -- Connection interfaces information exfiltration
+                     'connection_interfaces_exfiltration'   : 1 ,
+
+                    # -- Audio/Video eavesdropping
+                     'audio_video_eavesdropping'            : 1 ,
+                    
+                    # -- Suspicious connection establishment
+                     'suspicious_connection_establishment'  : 1 ,
+
+                    # -- PIM dataleakage
+                     'PIM_data_leakage'                     : 1 ,
+                    
+                    # -- Native code execution
+                     'code_execution'                       : 1 ,
+                    
+                    # APK 
+                     'apk_file_name'                        : 1 ,
+                     'SHA-1_hash'                           : 1 ,
+                     'file_list'                            : 2 ,
+                     'certificate_information'              : 2 ,
+                    
+                    
+                    # Manifest
+                     'main_activity'                        : 3 ,
+                     'activities'                           : 3 ,
+                     'services'                             : 3 ,
+                     'receivers'                            : 3 ,
+                     'providers'                            : 3 ,
+                     'permissions'                          : 1 ,
+                     'features'                             : 2 ,
+                     'libraries'                            : 2 ,
+                    
+                    
+                    # APIs
+                     'classes_list'                         : 3 ,
+                     'internal_classes_list'                : 3 ,
+                     'external_classes_list'                : 3 ,
+                     'internal_packages_list'               : 3 ,
+                     'external_packages_list'               : 3 
+    }
+```
+Simply add this dictionary entry `'telephony_services_abuse': 1` in the `# Malicious Behaviours Detection` zone.
+
 That's all !
 If you have not missed anything, your new criteria should now be included in the solution and yield some results in the report.
