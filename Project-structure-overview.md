@@ -22,4 +22,4 @@ As you can find more information for the androguard framework on its [official r
 * `apk`: filename and hash for the submitted apk file
 * `application`: get application package name, description and current version
 * `malicious_behaviours`: categories of sought behaviors
-* `manifest`: extract any information included in the `AndroidManifest.xml` file such as required permissions, activities, services, certificate etc.
+* `manifest`: extract any information included in the `AndroidManifest.xml` file such as required permissions, activities, services etc.
