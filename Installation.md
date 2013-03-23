@@ -16,8 +16,8 @@ $ sudo apt-get install python python-jinja2 git
 
 2. Download the latest Chilkat module on https://www.chilkatsoft.com/python.asp, according to your architecture (32 or 64 bits) and your python version (2.5, 2.6, 2.7, 3.0, 3.1, 3.2)
 ```
-$ wget https://www.chilkatsoft.com/download/chilkat-9.3.1-python-2.6-i686-linux.tar.gz
-$ tar xvf chilkat-9.3.1-python-2.6-i686-linux.tar.gz
+$ wget http://www.chilkatsoft.com/download/chilkat-9.4.0-python-2.6-i686-linux.tar.gz
+$ tar xvf chilkat-9.4.0-python-2.6-i686-linux.tar.gz
 $ mv usr/local/lib/python2.6/site-packages/* /usr/local/lib/python2.6/dist-packages
 ```
 _For some obscure reasons, putting the chilkat files in the `/usr/local/lib/python2.6/site-packages` directory does not work on Debian squeeze, that's why I'm putting them in the `/usr/local/lib/python2.6/dist-packages` directory_. 
