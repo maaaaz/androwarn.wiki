@@ -35,7 +35,6 @@ The VM is hosted on Sourceforge:
 
 You can find the Androwarn folder in the root directory:
 ```
-$ pwd
 /root/androwarn
 ```
 
