@@ -29,7 +29,7 @@ $ git clone https://github.com/maaaaz/androwarn.git
 
 All-in-One Virtual Machine
 --------------------------
-If you are still having some troubles to make Androwarn work, you can use the following Virtual Machine [OVA](http://en.wikipedia.org/wiki/Open_Virtualization_Format) file consisting of a fully functional androwarn installation along with its dependencies. You can then import the OVA file in VirtualBox or VMWare.
+If you are still having some troubles to make Androwarn work, you can use the following Virtual Machine [OVA](http://en.wikipedia.org/wiki/Open_Virtualization_Format) file consisting of a fully functional androwarn installation along with its dependencies. You can then import the OVA file in VirtualBox or VMWare.  
 The VM is hosted on Sourceforge:  
 `http://sourceforge.net/projects/androwarn/files/Debian - Androwarn VM/`
 
