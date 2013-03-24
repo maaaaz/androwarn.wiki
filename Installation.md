@@ -27,6 +27,41 @@ If you can't write into the`/usr` directory, simply drop the freshly extracted`_
 $ git clone https://github.com/maaaaz/androwarn.git
 ```
 
+All-in-One Virtual Machine
+--------------------------
+If you are still having some troubles to make Androwarn work, you can use the following Virtual Machine [OVA](http://en.wikipedia.org/wiki/Open_Virtualization_Format) file consisting of a fully functional androwarn installation along with its dependencies. You can then import the OVA file in VirtualBox or VMWare.
+The VM is hosted on Sourceforge:  
+`http://sourceforge.net/projects/androwarn/files/Debian - Androwarn VM/`
+
+You can find the Androwarn folder in the root directory:
+```
+$ pwd
+/root/androwarn
+```
+
+Dependencies to Androwarn are in the following versions:
+* Python 2.6.6
+* Jinja2 2.5.5
+* Chilkat 9.4.0
+
+This VM instance is based on a stable Debian Squeeze:
+```
+$ uname -a
+Linux Androwarn 2.6.32-5-686 #1 SMP Mon Feb 25 01:04:36 UTC 2013 i686 GNU/Linux
+```
+```
+$ lsb_release -d
+Description:    Debian GNU/Linux 6.0.7 (squeeze)
+```
+
+Credentials for both `root` and `debian` users are:
+```
+root:root
+debian:debian
+```
+
+No graphical manager is installed.
+
 Running Androwarn
 -------------
 After a successful installation of all the dependencies:
