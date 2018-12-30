@@ -3,7 +3,9 @@ How to install Androwarn
 Getting Androwarn
 -----------------
 # Easiest method
-`pip install androwarn`
+```
+pip install androwarn
+```
 
 # Second method
 ```
