@@ -3,7 +3,6 @@ As it consists of an end-to-end analysis-synthesis workflow, its internal struct
 
 At the root of the project you can find those directories :
 * `warn`: the core system
-* `guard`: the embedded `androguard` framework, responsible for APK/Dex parsing and generation of the Smali representation
 * `_SampleApplication`: a sample Android application, concentrating several potential malicious behaviors
 * `_SampleReports`: the HTML and TXT reports for the SampleApplication
 
