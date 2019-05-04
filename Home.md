@@ -1,4 +1,4 @@
-![Androwarn](https://github.com/maaaaz/androwarn/raw/master/Report/img/Androwarn_logo_text.png)
+![Androwarn](https://github.com/maaaaz/androwarn/blob/master/warn/report/report_template/img/Androwarn_logo_text.png)
 
 Getting started
 ---------------
